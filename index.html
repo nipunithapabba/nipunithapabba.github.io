@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nipunitha Pabba — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="site-nav">
+    <a href="#hero" class="nav-home">N.P</a>
+    <div class="nav-links">
+      <a href="#hero">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <div id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow">ECE UNDERGRAD · SIGNAL BUILDER</p>
+      <h1 class="hero-name">Nipunitha Pabba.</h1>
+      <div class="hero-typewriter">
+        <span class="hero-typewriter-static">I'm a </span><span class="hero-typewriter-word"></span><span class="hero-typewriter-cursor">|</span>
+      </div>
+      <div class="hero-tags">
+        <span class="hero-tag hero-tag-hw">Hardware</span>
+        <span class="hero-tag hero-tag-sw">Software</span>
+        <span class="hero-tag hero-tag-sys">Embedded</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="hero-btn"><span>See my work</span></a>
+        <a href="#contact" class="hero-btn"><span>Say hello</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <h2 class="section-title"><span class="num">01</span> PROJECTS</h2>
+
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-thumb">IMG</div>
+        <h3>Smart Home Automation</h3>
+        <p>
+          ESP32-based home automation system with sensor data logging
+          and a mobile dashboard. Placeholder description text goes
+          here describing the project in more detail.
+        </p>
+        <div class="project-meta">
+          <span class="chip">ESP32</span>
+          <span class="chip">C++</span>
+          <span class="chip">MQTT</span>
+        </div>
+        <a href="#" class="link-arrow">VIEW PROJECT &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">IMG</div>
+        <h3>Digital Signal Visualizer</h3>
+        <p>
+          A tool to visualize FFT and filter responses in real time.
+          Built as part of a signals &amp; systems coursework project.
+          Placeholder description text.
+        </p>
+        <div class="project-meta">
+          <span class="chip">PYTHON</span>
+          <span class="chip">NUMPY</span>
+          <span class="chip">MATPLOTLIB</span>
+        </div>
+        <a href="#" class="link-arrow">VIEW PROJECT &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">IMG</div>
+        <h3>Line-Following Robot</h3>
+        <p>
+          Arduino-powered robot using PID control and IR sensors to
+          follow a track. Placeholder description text for this
+          robotics project.
+        </p>
+        <div class="project-meta">
+          <span class="chip">ARDUINO</span>
+          <span class="chip">PID CONTROL</span>
+          <span class="chip">ROBOTICS</span>
+        </div>
+        <a href="#" class="link-arrow">VIEW PROJECT &rarr;</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">IMG</div>
+        <h3>Portfolio Website</h3>
+        <p>
+          This very website — a retro/brutalist styled portfolio
+          built with plain HTML &amp; CSS. Placeholder description
+          text.
+        </p>
+        <div class="project-meta">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+        </div>
+        <a href="#" class="link-arrow">VIEW PROJECT &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills">
+    <h2 class="section-title"><span class="num">02</span> SKILLS</h2>
+
+    <div class="skills-grid">
+      <div class="skill-block">
+        <h3>LANGUAGES</h3>
+        <ul>
+          <li>C / C++</li>
+          <li>Python</li>
+          <li>Verilog (HDL)</li>
+          <li>MATLAB</li>
+        </ul>
+      </div>
+
+      <div class="skill-block">
+        <h3>HARDWARE</h3>
+        <ul>
+          <li>Arduino &amp; ESP32</li>
+          <li>Raspberry Pi</li>
+          <li>Breadboard Prototyping</li>
+          <li>Basic PCB Design (KiCad)</li>
+        </ul>
+      </div>
+
+      <div class="skill-block">
+        <h3>TOOLS</h3>
+        <ul>
+          <li>Git &amp; GitHub</li>
+          <li>Multisim / LTspice</li>
+          <li>VS Code</li>
+          <li>Oscilloscope &amp; Multimeter</li>
+        </ul>
+      </div>
+
+      <div class="skill-block">
+        <h3>CONCEPTS</h3>
+        <ul>
+          <li>Digital Logic Design</li>
+          <li>Signals &amp; Systems</li>
+          <li>Microcontrollers</li>
+          <li>Circuit Analysis</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE / RESUME ===== -->
+  <section id="experience" class="experience">
+    <h2 class="section-title"><span class="num">03</span> EXPERIENCE</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-date">2025 — PRESENT</div>
+        <div class="timeline-content">
+          <h3>Member, IEEE Student Branch</h3>
+          <p class="org">University Name</p>
+          <p>
+            Placeholder description of responsibilities and activities
+            within the student chapter, including workshops and
+            technical events.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">SUMMER 2025</div>
+        <div class="timeline-content">
+          <h3>Embedded Systems Intern</h3>
+          <p class="org">Placeholder Company Inc.</p>
+          <p>
+            Placeholder description of internship work — assisted with
+            firmware development and testing for an embedded product
+            line.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">2024 — PRESENT</div>
+        <div class="timeline-content">
+          <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+          <p class="org">University Name</p>
+          <p>
+            Placeholder description — relevant coursework includes
+            Digital Electronics, Signals &amp; Systems, and
+            Microprocessors.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <a href="#" class="btn btn-outline">DOWNLOAD RESUME &darr;</a>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section id="blog" class="blog">
+    <h2 class="section-title"><span class="num">04</span> BLOG</h2>
+
+    <div class="blog-grid">
+      <article class="blog-card">
+        <p class="blog-date">JAN 01, 2026</p>
+        <h3>Getting Started with ESP32 and MQTT</h3>
+        <p>
+          Placeholder excerpt text about setting up an MQTT broker and
+          connecting an ESP32 to publish sensor readings.
+        </p>
+        <a href="#" class="link-arrow">READ MORE &rarr;</a>
+      </article>
+
+      <article class="blog-card">
+        <p class="blog-date">DEC 12, 2025</p>
+        <h3>Notes on Digital Logic Design</h3>
+        <p>
+          Placeholder excerpt text — a summary of concepts learned
+          while studying combinational and sequential circuits.
+        </p>
+        <a href="#" class="link-arrow">READ MORE &rarr;</a>
+      </article>
+
+      <article class="blog-card">
+        <p class="blog-date">NOV 03, 2025</p>
+        <h3>Why I Chose Electronics &amp; Communication</h3>
+        <p>
+          Placeholder excerpt text describing the journey into ECE and
+          what excites me about the field.
+        </p>
+        <a href="#" class="link-arrow">READ MORE &rarr;</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <h2 class="section-title"><span class="num">05</span> CONTACT</h2>
+
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <p>
+          Have a project in mind, an internship opportunity, or just
+          want to talk circuits? Drop a message.
+        </p>
+        <ul class="contact-list">
+          <li><span>EMAIL</span> nipunitha.pabba@example.com</li>
+          <li><span>LOCATION</span> Placeholder City, Country</li>
+          <li><span>GITHUB</span> github.com/nipunithapabba</li>
+          <li><span>LINKEDIN</span> linkedin.com/in/placeholder</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" action="#" method="POST">
+        <label for="name">NAME</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+
+        <label for="message">MESSAGE</label>
+        <textarea id="message" name="message" rows="5" placeholder="Type your message..."></textarea>
+
+        <button type="submit" class="btn">SEND MESSAGE &rarr;</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 NIPUNITHA PABBA — BUILT WITH HTML &amp; CSS</p>
+    <a href="#hero" class="back-to-top">BACK TO TOP &uarr;</a>
+  </footer>
+
+  <script>
+    (function () {
+      const hero = document.getElementById('hero');
+      const canvas = document.getElementById('hero-canvas');
+      const ctx = canvas.getContext('2d');
+
+      let w = 0, h = 0;
+      let mouseY = null;
+      let t = 0;
+
+      const waves = [
+        { color: '124,58,237', amp: 70, opacity: 0.8, lineWidth: 1.5, f1: 0.0035, f2: 0.0075, speed: 1.1 },
+        { color: '37,99,235', amp: 45, opacity: 0.55, lineWidth: 1.2, f1: 0.0045, f2: 0.0095, speed: 1.6 },
+        { color: '22,163,74', amp: 30, opacity: 0.4, lineWidth: 1.2, f1: 0.006, f2: 0.012, speed: 2.1 },
+        { color: '219,39,119', amp: 20, opacity: 0.35, lineWidth: 1.2, f1: 0.0075, f2: 0.015, speed: 2.6 }
+      ];
+
+      function resize() {
+        const rect = hero.getBoundingClientRect();
+        w = rect.width;
+        h = rect.height;
+        const dpr = window.devicePixelRatio || 1;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        if (mouseY === null) mouseY = h / 2;
+      }
+
+      hero.addEventListener('mousemove', function (e) {
+        const rect = hero.getBoundingClientRect();
+        mouseY = e.clientY - rect.top;
+      });
+
+      window.addEventListener('resize', resize);
+      resize();
+
+      function isMobile() {
+        return window.innerWidth <= 600;
+      }
+
+      function drawScanlines() {
+        ctx.fillStyle = 'rgba(0,0,0,0.06)';
+        for (let y = 0; y < h; y += 4) {
+          ctx.fillRect(0, y, w, 1);
+        }
+      }
+
+      function drawLabels() {
+        ctx.font = "9px 'JetBrains Mono', monospace";
+        ctx.fillStyle = 'rgba(181,178,172,0.5)';
+        ctx.textAlign = 'left';
+        ctx.fillText('CH1 — 5V/div', 14, 20);
+        ctx.fillText('TIME 100ms/div', 14, 32);
+
+        const now = new Date();
+        const pad = function (n) { return String(n).padStart(2, '0'); };
+        const time = pad(now.getHours()) + ':' + pad(now.getMinutes()) + ':' + pad(now.getSeconds());
+        ctx.textAlign = 'right';
+        ctx.fillText(time, w - 14, 20);
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const centerY = h / 2 + (mouseY - h / 2) * 0.4;
+        const ampScale = isMobile() ? 0.5 : 1;
+
+        waves.forEach(function (wave) {
+          ctx.beginPath();
+          ctx.strokeStyle = 'rgba(' + wave.color + ', ' + wave.opacity + ')';
+          ctx.lineWidth = wave.lineWidth;
+          const amp = wave.amp * ampScale;
+          for (let x = 0; x <= w; x += 3) {
+            const y = centerY +
+              amp * 0.6 * Math.sin(x * wave.f1 + t * wave.speed) +
+              amp * 0.4 * Math.sin(x * wave.f2 + t * wave.speed * 1.7);
+            if (x === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.stroke();
+        });
+
+        drawScanlines();
+        drawLabels();
+
+        t += 0.6;
+        requestAnimationFrame(draw);
+      }
+
+      draw();
+    })();
+
+    (function () {
+      const words = [
+        { text: "Engineer.", article: "an", font: "'JetBrains Mono', monospace", weight: 500, color: "#2563EB" },
+        { text: "Artist.", article: "a", font: "'Syne', sans-serif", weight: 800, color: "#DB2777" },
+        { text: "Photographer.", article: "a", font: "'Inter', sans-serif", weight: 500, color: "#EA580C" },
+        { text: "Swimmer.", article: "a", font: "'JetBrains Mono', monospace", weight: 500, color: "#16A34A" },
+        { text: "Dreamer.", article: "a", font: "'Syne', sans-serif", weight: 800, color: "#7C3AED" }
+      ];
+
+      const staticEl = document.querySelector('.hero-typewriter-static');
+      const wordEl = document.querySelector('.hero-typewriter-word');
+      const cursorEl = document.querySelector('.hero-typewriter-cursor');
+
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+
+      function applyWordStyle(word) {
+        staticEl.textContent = "I'm " + word.article + " ";
+        wordEl.style.fontFamily = word.font;
+        wordEl.style.fontWeight = word.weight;
+        wordEl.style.color = word.color;
+        cursorEl.style.color = word.color;
+      }
+
+      function typeLoop() {
+        const word = words[wordIndex];
+
+        if (!isDeleting && charIndex === 0) {
+          applyWordStyle(word);
+        }
+
+        if (!isDeleting) {
+          charIndex++;
+          wordEl.textContent = word.text.slice(0, charIndex);
+          if (charIndex === word.text.length) {
+            isDeleting = true;
+            setTimeout(typeLoop, 1200);
+            return;
+          }
+          setTimeout(typeLoop, 80);
+        } else {
+          charIndex--;
+          wordEl.textContent = word.text.slice(0, charIndex);
+          if (charIndex === 0) {
+            isDeleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            setTimeout(typeLoop, 300);
+            return;
+          }
+          setTimeout(typeLoop, 40);
+        }
+      }
+
+      typeLoop();
+    })();
+
+    (function () {
+      const nav = document.querySelector('.site-nav');
+      const hero = document.getElementById('hero');
+
+      function updateNavColor() {
+        if (window.scrollY < hero.offsetHeight) {
+          nav.classList.add('nav-on-dark');
+        } else {
+          nav.classList.remove('nav-on-dark');
+        }
+      }
+
+      window.addEventListener('scroll', updateNavColor, { passive: true });
+      updateNavColor();
+    })();
+  </script>
+
+</body>
+</html>
